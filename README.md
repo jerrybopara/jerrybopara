@@ -2,7 +2,7 @@
 
 **Co-Founder at [Vavensoft](https://vavensoft.com) · Solution & Cloud Architect · Mohali, Punjab, India**
 
-I help founders and product teams turn AI and SaaS ideas into systems that hold up in production. I co-founded Vavensoft, a software development company building AI-integrated products, SaaS platforms, mobile apps and cloud systems for clients in the US, UK, Europe and Australia.
+I help founders and product teams turn AI and SaaS ideas into systems that hold up in production. I co-founded Vavensoft, a software development company building AI-integrated products, SaaS platforms, mobile apps and cloud systems for clients across the globe.
 
 I started at the console and still think like an engineer. Over twelve years I went from full-stack development to DevOps and cloud architecture, and today I lead client discovery, solution architecture, delivery standards and the DevOps practice at Vavensoft. I stay hands-on where senior infrastructure judgement matters.
 

@@ -1,4 +1,4 @@
-## Hi, I'm Jerry Bopara 👋
+## Hi, I'm Jerry Bopara (Jarnail Singh) 👋
 
 **Co-Founder at [Vavensoft](https://vavensoft.com) · Solution & Cloud Architect · Mohali, Punjab, India**
 

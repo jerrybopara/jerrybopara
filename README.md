@@ -48,6 +48,7 @@ Red Hat Certified Engineer (RHCE) · Red Hat Certified System Administrator (RHC
 |---|---|
 | LinkedIn | [Jerry Bopara on LinkedIn](https://www.linkedin.com/in/jerrybopara/) |
 | Upwork | [Jerry Bopara on Upwork](https://www.upwork.com/freelancers/~01026da73e10332367) (shown as "Jerry B." because Upwork displays last names as an initial) |
+| Profile page | [Jerry Bopara at Vavensoft](https://www.vavensoft.com/team/jerry-bopara) |
 | Company | [Vavensoft](https://vavensoft.com) |
 | Agency on Upwork | [Vavensoft on Upwork](https://www.upwork.com/agencies/vavensoft/) |
 | Vavensoft on Facebook | [facebook.com/vavensoft](https://www.facebook.com/vavensoft/) |
